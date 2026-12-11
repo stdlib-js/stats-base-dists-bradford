@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-31)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,8 @@
 
 <details>
 
+-   [`d2b50d9`](https://github.com/stdlib-js/stdlib/commit/d2b50d94c04bbd726429976f721c8acf825859a8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/mean` [(#17146)](https://github.com/stdlib-js/stdlib/pull/17146) _(by Uday Gund)_
+-   [`1c689f5`](https://github.com/stdlib-js/stdlib/commit/1c689f54a7f5b3f7194c0dc498c661ef8beac7a4) - **refactor:** use `constants/float64/nan` in `stats/base/dists/bradford/variance` [(#17240)](https://github.com/stdlib-js/stdlib/pull/17240) _(by naman goyal)_
 -   [`e2a77ec`](https://github.com/stdlib-js/stdlib/commit/e2a77ec64c3b817185334570f41dfc68a5a75a50) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`2861fe4`](https://github.com/stdlib-js/stdlib/commit/2861fe430548bb441cce624fcfe35a66059c5fba) - **chore:** clean-up [(#16062)](https://github.com/stdlib-js/stdlib/pull/16062) _(by Philipp Burckhardt)_
 -   [`ee0f8b8`](https://github.com/stdlib-js/stdlib/commit/ee0f8b81c2f2a317660ec9b8296516037cc66e3d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
@@ -45,13 +47,15 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Om-A-osc
 -   Philipp Burckhardt
+-   Uday Gund
 -   Vishal Gaikwad
+-   naman goyal
 
 </section>
 
